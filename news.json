@@ -1,6 +1,11 @@
 [
   {
     "date": "30/12/2026",
+    "titre": "Version 0.1.2",
+    "texte": "Le jeu a maintenant sa propre icône !"
+  },
+  {
+    "date": "30/12/2026",
     "titre": "Version 0.1.1",
     "texte": "Les mises à jour arrivent maintenant toutes seules dans le launcher !"
   },
